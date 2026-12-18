@@ -10,6 +10,11 @@ Python
 Algorithm
 Linear Regression
 Project File
-Linear_Regression.py
+Linear_Regression.txt
+## Output Graph
+
+![Linear Regression Graph](Linear_regression_graph.png.png)
 Author
 Thakshinya.B
+
+
